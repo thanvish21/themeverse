@@ -90,6 +90,17 @@ The GitHub Pages site at [`site/`](site/) is a zero-dependency interactive brows
 python3 generate_site.py      # rebuild site/themes.json
 ```
 
+## Terminal preview
+
+See what a theme looks like directly in your terminal — no browser needed:
+
+```bash
+./preview.sh naruto              # preview one theme
+./preview.sh                     # random theme
+./preview.sh --compare naruto one-piece   # compare two themes
+./preview.sh --list              # list all 195 themes
+```
+
 ## Regenerate everything
 
 ```bash
